@@ -97,3 +97,9 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+/Assets/Character/Rifle Idle.fbx
+/Assets/Character/Rifle Run.fbx
+/Assets/Character/Shoot Rifle.fbx
+/Assets/Character/Rifle Idle.fbx.meta
+/Assets/Character/Rifle Run.fbx.meta
+/Assets/Character/Shoot Rifle.fbx.meta
